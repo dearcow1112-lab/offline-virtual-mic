@@ -43,6 +43,16 @@ python3 -m venv --system-site-packages .venv
 
 Source installation may need packages for your architecture.
 
+## Windows 10 / 11 (64-bit)
+
+1. Download `OfflineVirtualMic-Windows.exe` from **Releases**.
+2. Install the free [VB-Cable driver](https://vb-audio.com/Cable/) once. Then double-click the executable and use its system tray menu.
+3. Choose **Start Phone Mic**, then **Show Phone URL & QR Code**. Open the QR link on your phone and select **CABLE Output** as the microphone in your Windows app.
+
+After downloading the executable and driver, the mic works offline over local Wi-Fi or a phone hotspot. Windows stores the token and certificate in `%LOCALAPPDATA%\OfflineVirtualMic`. If Windows Firewall asks, allow access for the private network you use for the mic.
+
+To build the executable on GitHub, open **Actions → Build Windows → Run workflow**. Download **OfflineVirtualMic-Windows** from the completed run’s artifacts. A `v*` tag build also attaches the executable and checksum to that tag’s Release.
+
 ## Connect your phone
 
 1. Connect Linux to your phone’s mobile hotspot. From the tray, select **Start Phone Mic**, then **Show Phone URL & QR Code**.
